@@ -134,9 +134,7 @@ stufen = [
             "Die Luft wird dünner – im wahrsten Sinne des Wortes. Verlass die vier Wände, "
             "aber bleib auf unserem Grund und Boden.<br><br>"
             "Suche einen stummen Zeugen, der früher einmal nach oben gewachsen ist, bevor "
-            "er umfunktioniert wurde. Heute liegt er flach, hat einen schweren Deckel und "
-            "hütet das, was man drinnen nicht braucht. Ein Griff genügt, um sein Geheimnis "
-            "zu lüften."
+            "er umfunktioniert wurde."
         ),
         "frage": "Welcher Gegenstand draußen ist gesucht?",
         "loesungen": ["holztruhe", "truhe", "kiste", "holzkiste", "terrasse", "gartenbox", "box"],
